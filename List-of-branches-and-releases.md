@@ -7,9 +7,9 @@ dev: Development branch. It gets updated constantly.
 ## Comparisons
 |                | main       | dev          |
 | -------------- | ---------- | ------------ |
-| Latest release | v1.2.2     | v1.2.2 |
-| Release status | Stable     | Stable |
-| Last updated   | 11-01-2024 | 11-01-2024 |
+| Latest release | v1.2.2     | v1.3.0 |
+| Release status | Stable     | Unstable |
+| Last updated   | 11-01-2024 | 31-01-2024 |
 
 Note: the date format used here is DD/MM/YYYY.
 
@@ -17,7 +17,7 @@ Note: the date format used here is DD/MM/YYYY.
 
 | Release branch | Last release | Status           | First release date               | End of Support (Last release date) |
 | -------------- | ------------ | ---------------- | -------------------------------- | ------------------ |
-| 1.3.x          | None yet     | Not released yet | Not released yet                 | Undefined          |
-| 1.2.x          | 1.2.2        | Active           | Decmeber 22nd 2023 (pre-release) | Undefined          |
+| 1.3.x          | 1.3.0        | Coming soon      | Not released yet                 | Undefined          |
+| 1.2.x          | 1.2.2        | Discontinued     | Decmeber 22nd 2023 (pre-release) | January 11th 2024  |
 | 1.1.x          | 1.1.3        | Discontinued     | Decmeber 18th 2023               | December 25th 2023 |
 | 1.0.x          | 1.0.1        | Discontinued     | December 12th 2023               | December 14th 2023 |
